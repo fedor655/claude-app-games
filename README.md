@@ -4,7 +4,7 @@
 
 Four games and toys hidden in the Claude desktop app, each running on its own as a single page. Nothing to install, no internet needed.
 
-> **Keep this private.** The code belongs to Anthropic, and both snow scenes are marked early access in the source. Please don't publish or share it.
+> **Keep this private.** Both snow scenes are marked early access in the source. Please don't publish or share it.
 
 ## Play
 
