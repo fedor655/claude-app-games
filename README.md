@@ -64,6 +64,10 @@ On the Code tab you can pick Clawd up off the message box. Let go and he finds h
 - **jetpack** if you carry him far to the side
 - **hop** if you lift him just a little
 
+## More inside the app
+
+The games are a small part of it. The app also holds screen themes with 102 ready-made 3D worlds, mods that change its interface, a Bluetooth desk pet, 3D modelling for printing and plenty of small surprises. [FINDINGS.md](FINDINGS.md) lists them and says what you can do with them.
+
 ## What is original
 
 The `original` folders hold the files exactly as the app ships them, and the pages contain the same code. It is edited only at the edges: the export line, and in Flying Clawd the import line too.
